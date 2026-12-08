@@ -1,0 +1,398 @@
+@charset "utf-8";
+
+html {
+  /* ブラウザのデフォルトが16px */
+  /* 1emが10pxになるように調整 */
+  font-size: 62.5%;
+}
+
+body {
+  line-height: 1.5;
+  font-size: 1.6rem;
+  font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN",
+    "Hiragino Sans", Meiryo, sans-serif;
+  text-align: center;
+
+  background-image: url("../img/backimg.jpg");
+  background-color: #254525;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+header,
+main,
+footer,
+h1,
+h2,
+h3,
+p,
+div,
+table,
+.field,
+.btn-area,
+.filler01 {
+  margin: 0.5em 0em 0em 0em;
+  padding: 0.1em;
+}
+
+th,
+td {
+  line-height: 1.2em;
+  padding: 0.1em;
+}
+
+/*******************************************************/
+/* 見出し                                              */
+/*******************************************************/
+h1 {
+  color: #fff8e7;
+  text-shadow: 0 0 8px #648b45;
+  border: 1px solid #a8c686;
+  border-radius: 15px;
+  background: rgba(25, 65, 35, 0.55);
+  box-shadow: 0 2px 8px #426b35;
+  padding: 0.3em;
+}
+
+h2 {
+  color: #fff8e7;
+  font-weight: 1000;
+  text-shadow: 0 2px 5px #254525;
+}
+
+/*******************************************************/
+/* メイン                                              */
+/*******************************************************/
+
+/* KEY 入力エリア */
+.field01 {
+  position: relative;
+  height: 5em;
+}
+
+/* MEMO 入力エリア */
+.field02 {
+  position: relative;
+  height: 10em;
+}
+
+/* ラベル */
+label {
+  position: absolute;
+  left: 0.5em;
+  color: #f1ffe2;
+  font-weight: 1000;
+  text-shadow: 0 2px 5px #254525;
+}
+
+/* 必須の表示 */
+label::after {
+  margin-left: 1em;
+  padding: 0px 6px 0px 6px;
+  border-radius: 4px;
+  font-size: 0.6em;
+  color: white;
+  background-color: #a75c46;
+  content: "必須";
+}
+
+/* テキストエリア */
+textarea {
+  position: absolute;
+  top: 2em;
+  left: 3em;
+  border: 1px solid #a8c686;
+  border-radius: 4px;
+  background-color: rgba(255, 253, 242, 0.75);
+  color: #254525;
+  box-shadow: 0 0 5px #668b45;
+  max-width: 85%;
+}
+
+textarea:focus {
+  outline: none;
+  box-shadow: 0 0 12px #b1d88a;
+}
+
+/* プレースホルダー */
+textarea::placeholder {
+  color: #687b57;
+}
+
+/*******************************************************/
+/* ボタン                                              */
+/*******************************************************/
+.btn-area {
+  margin-left: 3em;
+  text-align: left;
+}
+
+#save,
+#select,
+#del,
+#allClear {
+  padding: 0.5em;
+  border-radius: 0.3em;
+  color: whitesmoke;
+  font-size: 1em;
+  background: linear-gradient(#285b30, #629447);
+  border: 1px solid #b1d88a;
+  box-shadow: 0 2px 6px #315b30;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* 選択ボタン */
+#select {
+  background: linear-gradient(#286b59, #65a88c);
+  border-color: #b4dfc9;
+}
+
+/* 削除ボタン */
+#del {
+  background: linear-gradient(#8b3030, #c96b55);
+  border-color: #e8a28e;
+  box-shadow: 0 2px 6px #613a30;
+}
+
+/* 全て削除ボタン */
+#allClear {
+  background: linear-gradient(#c5a047, #f1d78b);
+  border-color: #f5e4b0;
+  color: #45351b;
+  box-shadow: 0 2px 6px #796332;
+}
+
+#save:hover,
+#select:hover,
+#del:hover,
+#allClear:hover,
+#btn99:hover {
+  filter: brightness(1.2);
+  box-shadow: 0 0 12px #d9edb9;
+}
+
+/*******************************************************/
+/* class=back                                          */
+/* id=btn99 backボタン                                  */
+/*******************************************************/
+.back {
+  text-align: center;
+}
+
+#btn99 {
+  padding: 0.3em;
+  border-radius: 0.3em;
+  color: whitesmoke;
+  font-size: 1.2em;
+  background: linear-gradient(#285b30, #629447);
+  border: 1px solid #b1d88a;
+  box-shadow: 0 2px 8px #315b30;
+  width: 15%;
+  min-width: 80px;
+  cursor: pointer;
+}
+
+/*******************************************************/
+/* LocalStorage 照会テーブル                            */
+/*******************************************************/
+#table1 {
+  width: 80%;
+  margin-left: 3em;
+  border-collapse: collapse;
+  color: white;
+  box-shadow: 0 0 8px #426b35;
+}
+
+#table1 th {
+  background: rgba(35, 70, 35, 0.85);
+  border: 1px solid #a8c686;
+  color: #fff8e7;
+  padding: 0.7em;
+}
+
+#table1 td {
+  background-color: rgba(30, 60, 35, 0.65);
+  border: 1px solid #a8c686;
+  color: #fff8e7;
+  padding: 0.7em;
+  overflow-wrap: anywhere;
+}
+
+#table1 tr:hover td {
+  background-color: rgba(85, 125, 55, 0.9);
+}
+
+.width10 {
+  width: 10%;
+}
+
+.width30 {
+  width: 30%;
+}
+
+.width60 {
+  width: 60%;
+}
+
+/* version-up5 add-str */
+.width50 {
+  width: 50%;
+}
+
+/* ごみ箱アイコン */
+.trash {
+  background-color: transparent;
+  border: none;
+  color: #fff8e7;
+  font-size: 1.5em;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.trash:hover {
+  transform: scale(1.2);
+  filter: brightness(1.2);
+}
+/* version-up5 add-end */
+
+/*******************************************************/
+/* レスポンシブ対応                                     */
+/*******************************************************/
+/* mobileのときのスタイル */
+@media screen and (max-width: 480px) {
+  label {
+    left: 0.1em;
+  }
+
+  textarea {
+    left: 0.1em;
+  }
+
+  .btn-area {
+    margin-left: 0.1em;
+  }
+
+  #table1 {
+    width: 100%;
+    margin-left: 0.1em;
+  }
+}
+
+/*******************************************************/
+/* SweetAlert                                          */
+/*******************************************************/
+.swal2-title,
+.swal2-content {
+  color: #254525 !important;
+  font-weight: bold !important;
+  text-shadow: none !important;
+}
+
+.swal2-popup {
+  width: 32em !important;
+  max-width: 95% !important;
+  border-radius: 15px !important;
+  border: 1px solid #a8c686;
+  box-shadow: 0 0 20px #254525;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+
+/* エラー画面 */
+.popup-error {
+  background-image: url("../img/error.jpg") !important;
+  background-color: #ffe4df !important;
+  border-color: #e8b5ac !important;
+  box-shadow: 0 0 15px #e8b5ac !important;
+}
+
+/* 確認画面 */
+.popup-question {
+  background-image: url("../img/question.jpg") !important;
+  background-color: #e8f2dc !important;
+  border-color: #a8c686 !important;
+  box-shadow: 0 0 15px #a8c686 !important;
+}
+
+/* 成功画面 */
+.popup-success {
+  background-image: url("../img/success.jpg") !important;
+  background-color: #fff5d6 !important;
+  border-color: #d4d99b !important;
+  box-shadow: 0 0 15px #d4d99b !important;
+}
+
+/* OKボタン */
+.swal2-confirm {
+  background: linear-gradient(#396b35, #78a653) !important;
+  border: 1px solid #c6e5a0 !important;
+}
+
+/* Cancelボタン */
+.swal2-cancel {
+  background-color: #8b8272 !important;
+}
+
+/* アイコン */
+.swal2-icon {
+  background: transparent !important;
+}
+
+/* 確認アイコン */
+.swal2-icon.swal2-question {
+  color: #648b45 !important;
+  border-color: #648b45 !important;
+}
+
+/* 成功アイコン */
+.swal2-success-line-tip,
+.swal2-success-line-long {
+  background-color: #648b45 !important;
+}
+
+.swal2-success-ring {
+  border-color: #a8c686 !important;
+}
+
+/* 成功アイコンの白い背景を消す */
+.swal2-success-circular-line-left,
+.swal2-success-circular-line-right,
+.swal2-success-fix {
+  background: transparent !important;
+}
+
+/* ポップアップの後ろの画面 */
+.swal2-container.swal2-backdrop-show {
+  background-color: rgba(0, 0, 0, 0.35) !important;
+}
+/* 情報画面 */
+.popup-info {
+  background-image: url("../img/question.jpg") !important;
+  background-color: #e8f2dc !important;
+  border-color: #a8c686 !important;
+  box-shadow: 0 0 15px #a8c686 !important;
+}
+
+/* 情報アイコン */
+.swal2-icon.swal2-info {
+  color: #648b45 !important;
+  border-color: #648b45 !important;
+}
+/* 稲穂アイコン */
+.trash {
+  width: 35px;
+  height: 35px;
+  object-fit: contain;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.trash:hover {
+  transform: scale(1.2);
+  filter: brightness(1.2);
+}
